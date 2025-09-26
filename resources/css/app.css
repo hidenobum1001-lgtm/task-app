@@ -1,0 +1,102 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body{
+    text-align:center;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+h1{
+    font-size: 80px;
+    margin: 10px;
+    color: #dcdcdc;
+    font-family: "Arial",sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+#taskList{
+    border-radius: 15px;
+    padding: 12px;
+    margin: 12px;
+    background-color: #333333;
+    text-align: left;
+    margin: 20px auto;
+    max-width: 800px;
+}
+.task-id{
+    color: #626262;
+    font-size: 12px;
+}
+.task-date{
+    color: #626262;
+    font-size: 12px;
+}
+.delete-button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    margin-left: 5px;
+    color:white;
+}
+.delete-icon {
+  color: rgb(136, 136, 136);            /* 通常の色 */
+  cursor: pointer;         /* マウスカーソルを手にする */
+  transition: color 0.8s;  /* 色の変化をスムーズにする */
+}
+
+.delete-button:hover .delete-icon {
+  color: red;              /* ホバー時に赤くなる */
+}
+.input-wrapper {
+  position: relative;      /* ボタンをinput上に重ねるため */
+  width: 100%;
+  max-width: 500px;
+  margin: 10px auto;
+}
+
+#taskInput {
+  width: 100%;
+  height: 40px;
+  padding: 0 50px 0 12px;  /* 右側にボタン分のスペースを空ける */
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+#addButton {
+  position: absolute;      /* inputの上に重ねる */
+  right: 5px;              /* 右端に配置 */
+  top: 50%;                /* 縦中央に */
+  transform: translateY(-50%); /* 縦中央揃え */
+  width: 36px;             /* 丸のサイズ */
+  height: 36px;
+  border-radius: 50%;      /* 完全な円形にする */
+  border: none;
+  background-color: #ffffff;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333333;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  transition: background-color 0.5s ease;
+}
+#addButton:hover{
+    background-color:#b5b5b5;
+}
